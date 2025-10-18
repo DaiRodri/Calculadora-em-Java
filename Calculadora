@@ -1,0 +1,56 @@
+import java.util.Scanner;
+
+public class Calculadora {
+    
+    public static void main(String[] args) {
+        
+        Scanner entrada = new Scanner(System.in);
+        
+        System.out.println("Entre com o primiero numero");
+        
+        double num1 = entrada.nextDouble();
+        
+        System.out.println("Entre com o segundo número");
+        
+        double num2 = entrada.nextDouble();
+        
+        System.out.println("Entre com a operação +.-,*, /");
+        
+        char ope = entrada.next().charAt(0);
+        
+        double resultado = 0 ;
+        
+        if (ope == '+') {
+            
+           resultado = num1 + num2 ;
+           
+           System.out.println (" O resultado da soma é : " + resultado);
+        }
+        
+        if (ope == '-') {
+            
+           resultado = num1 - num2 ;
+           
+           System.out.println (" O resultado da subtração é : " + resultado);
+        }
+        
+        if (ope == '*') {
+            
+           resultado = num1 * num2 ;
+           
+           System.out.println (" O resultado da multiplicação é : " + resultado);
+        }
+        
+        if (ope == '/') {
+            
+           resultado = num1 / num2 ;
+           
+           System.out.println (" O resultado da divisão é : " + resultado);
+        }
+        
+        
+        
+        
+        
+    }
+}
